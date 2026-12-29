@@ -1,3 +1,8 @@
+## v2.0.2 IN PROGRESS
+
+### Features
+* Add DeployConfig.json (ADR-0013 Configuration Management) ([MODCITEM-56](https://folio-org.atlassian.net/browse/MODCITEM-56))
+
 ## v2.0.0 2026-04-16
 
 ### Breaking changes
